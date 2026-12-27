@@ -22,7 +22,7 @@ def main() -> None:
     a = ap.parse_args()
     backend = MockBackend() if a.backend == "mock" else TabPFNBackend(a.budget)
     tasks = {"pilot": PILOT, "controls": CONTROLS, "full": PILOT + CONTROLS}[a.stage]
-    arms = list(ARMS) if a.stage == "full" else PILOT_ARMS
+    arms = [x for x in ARMS if not x.endswith("medium")] if a.stage == "full" else PILOT_ARMS
     arms = [x for x in arms if a.arm in (None, x)]
     made = [t for t in (f() for f in tasks) if a.only in t.key]
     # Cheap arms first, then one replicate of every dataset before the second of any.

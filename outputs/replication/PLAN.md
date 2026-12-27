@@ -25,6 +25,19 @@ For each of the six rig cases, two random draws keep 80% of the old rows, chosen
 
 The check compares each run with the Standard run on all rows, to save tokens. The draws overlap and come from one machine, so this tests how fragile the flip is, not how common it is elsewhere. Runs with `group_col` go first; if the token limit stops the rest, we say which are missing.
 
+## Added on 28 December 2026: the normal Thinking level
+
+Written before any run described here. So far every fit used `micro`, the smallest level. `medium` is what you get when you switch Thinking on without choosing a level.
+
+The six rig cases run once more with `group_col` at `medium`; rows, seed 0 and log loss stay as in the first runs. The four cases that were backwards at `micro` go first.
+
+- The flip **also happens** at `medium` if at least 3 of 6 runs are backwards.
+- It **sometimes happens** with 1 or 2 of 6.
+- It **did not happen here** with 0 of 6. That is not proof that `medium` is safe on other data.
+- For every run we also report whether the check gives the right answer.
+
+There are no runs without `group_col` at `medium`, so this says nothing about whether leaving it out still helps there. Token limit: 4.5M. After the first run, a new one starts only if twice the most expensive run so far still fits. If the limit stops us, we say which cases are missing.
+
 ## Results (27 December 2026)
 
 - **Second dataset: partly repeats.** 1 of 3 backwards with `group_col` (AUC 0.006), 0 of 3 without, 0 of 3 with small groups.

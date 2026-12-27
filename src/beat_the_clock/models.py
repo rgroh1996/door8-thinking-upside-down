@@ -22,6 +22,7 @@ ARMS: dict[str, tuple[str, bool, str | None]] = {
     "think": ("base", False, "micro"),
     "think_context": ("base", True, "micro"),
     "think_context_rolling": ("rolling", True, "micro"),
+    "think_context_medium": ("base", True, "medium"),  # only for scripts/medium.py
 }
 TOKENS_PER_FIT_SECOND = 800
 PILOT_ARMS = ["off", "off_group", "off_rolling", "think_context"]
