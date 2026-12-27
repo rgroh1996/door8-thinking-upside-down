@@ -1,0 +1,194 @@
+[
+ {
+  "task": "rig_accumulator-cooler3",
+  "setup": "few groups",
+  "seed": "rows1",
+  "auc": 0.13736715587044535,
+  "standard_auc": 0.9272158762290343,
+  "agreement": -0.8574208408985932
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "setup": "few groups",
+  "seed": "rows1",
+  "auc": 0.2954607070561018,
+  "standard_auc": 0.9966563042220937,
+  "agreement": -0.05902196462125451
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "setup": "few groups",
+  "seed": "rows1",
+  "auc": 0.9992304290137107,
+  "standard_auc": 0.9848385670057497,
+  "agreement": 0.9823288783136128
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "setup": "few groups",
+  "seed": "rows1",
+  "auc": 0.31373360938578326,
+  "standard_auc": 0.9999741200828156,
+  "agreement": -0.5794267261932815
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "setup": "few groups",
+  "seed": "rows1",
+  "auc": 1.0,
+  "standard_auc": 1.0,
+  "agreement": 0.913060893257471
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "setup": "few groups",
+  "seed": "rows1",
+  "auc": 3.356831151393057e-05,
+  "standard_auc": 1.0,
+  "agreement": -0.6798875761001563
+ },
+ {
+  "task": "rig_accumulator-cooler3",
+  "setup": "few groups",
+  "seed": "rows2",
+  "auc": 0.7776532677848467,
+  "standard_auc": 0.9272158762290343,
+  "agreement": 0.7917558143440074
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "setup": "few groups",
+  "seed": "rows2",
+  "auc": 0.06484058704453442,
+  "standard_auc": 0.9966563042220937,
+  "agreement": -0.5843992106704861
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "setup": "few groups",
+  "seed": "rows2",
+  "auc": 0.9875807164971252,
+  "standard_auc": 0.9848385670057497,
+  "agreement": 0.9741040562513589
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "setup": "few groups",
+  "seed": "rows2",
+  "auc": 0.17758799171842649,
+  "standard_auc": 0.9999741200828156,
+  "agreement": -0.6753463479607157
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "setup": "few groups",
+  "seed": "rows2",
+  "auc": 0.9999999999999999,
+  "standard_auc": 1.0,
+  "agreement": 0.9199199277629618
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "setup": "few groups",
+  "seed": "rows2",
+  "auc": 1.0,
+  "standard_auc": 1.0,
+  "agreement": 0.9473483170838315
+ },
+ {
+  "task": "rig_accumulator-cooler3",
+  "setup": "no groups",
+  "seed": "rows1",
+  "auc": 0.8415811162521688,
+  "standard_auc": 0.9272158762290343,
+  "agreement": 0.8905839307450925
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "setup": "no groups",
+  "seed": "rows1",
+  "auc": 0.9999819259687681,
+  "standard_auc": 0.9966563042220937,
+  "agreement": 0.9842271874551524
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "setup": "no groups",
+  "seed": "rows1",
+  "auc": 0.9939672711189739,
+  "standard_auc": 0.9848385670057497,
+  "agreement": 0.9818642371272261
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "setup": "no groups",
+  "seed": "rows1",
+  "auc": 0.9999999999999999,
+  "standard_auc": 0.9999741200828156,
+  "agreement": 0.9835596139000459
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "setup": "no groups",
+  "seed": "rows1",
+  "auc": 1.0,
+  "standard_auc": 1.0,
+  "agreement": 0.9205821406048057
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "setup": "no groups",
+  "seed": "rows1",
+  "auc": 1.0,
+  "standard_auc": 1.0,
+  "agreement": 0.9341649321719304
+ },
+ {
+  "task": "rig_accumulator-cooler3",
+  "setup": "no groups",
+  "seed": "rows2",
+  "auc": 0.8617336610757663,
+  "standard_auc": 0.9272158762290343,
+  "agreement": 0.907944843219143
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "setup": "no groups",
+  "seed": "rows2",
+  "auc": 1.0,
+  "standard_auc": 0.9966563042220937,
+  "agreement": 0.9761000198090911
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "setup": "no groups",
+  "seed": "rows2",
+  "auc": 0.9899513489606369,
+  "standard_auc": 0.9848385670057497,
+  "agreement": 0.9812265382892751
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "setup": "no groups",
+  "seed": "rows2",
+  "auc": 1.0,
+  "standard_auc": 0.9999741200828156,
+  "agreement": 0.9814608904750235
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "setup": "no groups",
+  "seed": "rows2",
+  "auc": 1.0,
+  "standard_auc": 1.0,
+  "agreement": 0.9180746559187143
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "setup": "no groups",
+  "seed": "rows2",
+  "auc": 1.0,
+  "standard_auc": 1.0,
+  "agreement": 0.9016796647124876
+ }
+]

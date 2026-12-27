@@ -1,0 +1,272 @@
+[
+ {
+  "task": "rig_accumulator-cooler3",
+  "case": "two old groups only",
+  "groups": 2,
+  "stream": {
+   "log_loss": 0.8034371736722083,
+   "auc": 0.6922715442452284,
+   "ap": 0.601234910711122
+  },
+  "train": {
+   "log_loss": 1.2725592842592783e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "case": "two old groups only",
+  "groups": 2,
+  "stream": {
+   "log_loss": 1.2025656773420728,
+   "auc": 0.0068139097744360924,
+   "ap": 0.39907526082824396
+  },
+  "train": {
+   "log_loss": 0.16414779547484468,
+   "auc": 0.999998156382971,
+   "ap": 0.9999981812295615
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "case": "two old groups only",
+  "groups": 2,
+  "stream": {
+   "log_loss": 0.42616228320069033,
+   "auc": 0.9833348076072534,
+   "ap": 0.9892397471117778
+  },
+  "train": {
+   "log_loss": 0.011079495027145758,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "case": "two old groups only",
+  "groups": 2,
+  "stream": {
+   "log_loss": 0.028922715877366827,
+   "auc": 1.0,
+   "ap": 1.0
+  },
+  "train": {
+   "log_loss": 1.118311937778839e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "case": "two old groups only",
+  "groups": 2,
+  "stream": {
+   "log_loss": 6.622508575754216e-05,
+   "auc": 1.0,
+   "ap": 0.9999999999999999
+  },
+  "train": {
+   "log_loss": 3.083650492076947e-05,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "case": "two old groups only",
+  "groups": 2,
+  "stream": {
+   "log_loss": 3.206290762498985e-05,
+   "auc": 1.0,
+   "ap": 1.0
+  },
+  "train": {
+   "log_loss": 1.000168619272137e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler3",
+  "case": "new group has both classes",
+  "groups": 3,
+  "stream": {
+   "log_loss": 0.014224088456327607,
+   "auc": 1.0,
+   "ap": 1.0
+  },
+  "train": {
+   "log_loss": 1.0106103891945825e-05,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "case": "new group has both classes",
+  "groups": 3,
+  "stream": {
+   "log_loss": 4.621384817706786e-05,
+   "auc": 1.0,
+   "ap": 1.0
+  },
+  "train": {
+   "log_loss": 1.7445410071295845e-05,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "case": "new group has both classes",
+  "groups": 3,
+  "stream": {
+   "log_loss": 0.00043741425659866333,
+   "auc": 1.0,
+   "ap": 0.9999999999999997
+  },
+  "train": {
+   "log_loss": 4.5459315734308564e-05,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "case": "new group has both classes",
+  "groups": 3,
+  "stream": {
+   "log_loss": 0.00029615187211071647,
+   "auc": 1.0,
+   "ap": 1.0000000000000002
+  },
+  "train": {
+   "log_loss": 1.0176548683719726e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "case": "new group has both classes",
+  "groups": 3,
+  "stream": {
+   "log_loss": 1.0013105906152004e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  },
+  "train": {
+   "log_loss": 1.0000005000143808e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "case": "new group has both classes",
+  "groups": 3,
+  "stream": {
+   "log_loss": 1.0284965046286695e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  },
+  "train": {
+   "log_loss": 1.0000005000144835e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler3",
+  "case": "many small groups",
+  "groups": 154,
+  "stream": {
+   "log_loss": 0.7243433249331327,
+   "auc": 0.8687373481781376,
+   "ap": 0.8214023785409758
+  },
+  "train": {
+   "log_loss": 1.398917773065186e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "case": "many small groups",
+  "groups": 154,
+  "stream": {
+   "log_loss": 0.08083662912986567,
+   "auc": 1.0,
+   "ap": 0.9999999999999999
+  },
+  "train": {
+   "log_loss": 1.0753372448093407e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "case": "many small groups",
+  "groups": 153,
+  "stream": {
+   "log_loss": 0.3586965754463558,
+   "auc": 1.0,
+   "ap": 1.0
+  },
+  "train": {
+   "log_loss": 1.0072786317225601e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "case": "many small groups",
+  "groups": 154,
+  "stream": {
+   "log_loss": 0.029649529078645754,
+   "auc": 1.0,
+   "ap": 0.9999999999999999
+  },
+  "train": {
+   "log_loss": 1.0331869129052475e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "case": "many small groups",
+  "groups": 154,
+  "stream": {
+   "log_loss": 4.686786332187506e-06,
+   "auc": 1.0,
+   "ap": 0.9999999999999999
+  },
+  "train": {
+   "log_loss": 1.0214758806977144e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "case": "many small groups",
+  "groups": 153,
+  "stream": {
+   "log_loss": 4.596603469144113e-05,
+   "auc": 1.0,
+   "ap": 0.9999999999999999
+  },
+  "train": {
+   "log_loss": 1.0620435402448113e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ }
+]

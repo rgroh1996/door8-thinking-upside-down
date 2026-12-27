@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+data/
+outputs/mock/
+outputs/cache/*.model.json
+IDEAS.md
+.env
+.DS_Store
+outputs/logs/

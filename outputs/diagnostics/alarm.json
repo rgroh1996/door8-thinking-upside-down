@@ -1,0 +1,326 @@
+[
+ {
+  "task": "rig_accumulator-cooler3",
+  "arm": "think",
+  "train": {
+   "log_loss": 1.0121646666248767e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler3",
+  "arm": "think_context",
+  "train": {
+   "log_loss": 2.348355555552028,
+   "auc": 0.0,
+   "ap": 0.4053603280166592
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler3",
+  "arm": "think_context_rolling",
+  "train": {
+   "log_loss": 2.307508664036986,
+   "auc": 0.0,
+   "ap": 0.4053603280166592
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "arm": "think",
+  "train": {
+   "log_loss": 1.7222961697171936e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "arm": "think_context",
+  "train": {
+   "log_loss": 0.13126802681416933,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "arm": "think_context_rolling",
+  "train": {
+   "log_loss": 0.04658488240288396,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "arm": "think",
+  "train": {
+   "log_loss": 1.0273041618482438e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "arm": "think_context",
+  "train": {
+   "log_loss": 0.0003685999224526699,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "arm": "think_context_rolling",
+  "train": {
+   "log_loss": 1.5520864209832403e-05,
+   "auc": 1.0,
+   "ap": 0.9999999999999999
+  }
+ },
+ {
+  "task": "steel_peak-month08",
+  "arm": "think",
+  "train": {
+   "log_loss": 0.09055215347056503,
+   "auc": 0.9972136065762092,
+   "ap": 0.9766633990273049
+  }
+ },
+ {
+  "task": "steel_peak-month08",
+  "arm": "think_context",
+  "train": {
+   "log_loss": 0.0675472403708995,
+   "auc": 0.9965697707035978,
+   "ap": 0.9695934375572761
+  }
+ },
+ {
+  "task": "steel_peak-month08",
+  "arm": "think_context_rolling",
+  "train": {
+   "log_loss": 0.06657109792707304,
+   "auc": 0.9965430555221616,
+   "ap": 0.9685935080318644
+  }
+ },
+ {
+  "task": "steel_peak-month10",
+  "arm": "think",
+  "train": {
+   "log_loss": 0.07913237966029567,
+   "auc": 0.9988104850963333,
+   "ap": 0.9887159033694192
+  }
+ },
+ {
+  "task": "steel_peak-month10",
+  "arm": "think_context",
+  "train": {
+   "log_loss": 0.06248286798438811,
+   "auc": 0.9973865402481484,
+   "ap": 0.9746791332397936
+  }
+ },
+ {
+  "task": "steel_peak-month10",
+  "arm": "think_context_rolling",
+  "train": {
+   "log_loss": 0.05937574596062993,
+   "auc": 0.9977280554759651,
+   "ap": 0.9778284688691924
+  }
+ },
+ {
+  "task": "steel_peak-month12",
+  "arm": "think",
+  "train": {
+   "log_loss": 0.09365784493708695,
+   "auc": 0.9969117124795794,
+   "ap": 0.9708168094855648
+  }
+ },
+ {
+  "task": "steel_peak-month12",
+  "arm": "think_context",
+  "train": {
+   "log_loss": 0.0625588606339295,
+   "auc": 0.9968776191490872,
+   "ap": 0.9716541812644828
+  }
+ },
+ {
+  "task": "steel_peak-month12",
+  "arm": "think_context_rolling",
+  "train": {
+   "log_loss": 0.060769808078602876,
+   "auc": 0.996584984729029,
+   "ap": 0.9676661235455816
+  }
+ },
+ {
+  "task": "bikes-2026-11-05",
+  "arm": "think",
+  "train": {
+   "log_loss": 0.0039061353469554676,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "bikes-2026-11-05",
+  "arm": "think_context",
+  "train": {
+   "log_loss": 0.030743559535280785,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "bikes-2026-11-05",
+  "arm": "think_context_rolling",
+  "train": {
+   "log_loss": 0.00725856416674379,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "bikes-2026-11-14",
+  "arm": "think",
+  "train": {
+   "log_loss": 0.0022026348071648235,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "bikes-2026-11-14",
+  "arm": "think_context",
+  "train": {
+   "log_loss": 0.016305009782598183,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "bikes-2026-11-14",
+  "arm": "think_context_rolling",
+  "train": {
+   "log_loss": 0.002440573372145665,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "bikes-2026-11-24",
+  "arm": "think",
+  "train": {
+   "log_loss": 0.005516610929933399,
+   "auc": 0.9999954970370504,
+   "ap": 0.9999287850733511
+  }
+ },
+ {
+  "task": "bikes-2026-11-24",
+  "arm": "think_context",
+  "train": {
+   "log_loss": 0.021858734529144042,
+   "auc": 0.9999729822223022,
+   "ap": 0.9995797151869917
+  }
+ },
+ {
+  "task": "bikes-2026-11-24",
+  "arm": "think_context_rolling",
+  "train": {
+   "log_loss": 0.005177672447371166,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "arm": "think",
+  "train": {
+   "log_loss": 1.007435528614925e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "arm": "think_context",
+  "train": {
+   "log_loss": 1.2771395387071094,
+   "auc": 0.00158779576587796,
+   "ap": 0.2864983925711359
+  }
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "arm": "think_context_rolling",
+  "train": {
+   "log_loss": 0.502586567736334,
+   "auc": 0.947185900096859,
+   "ap": 0.9536235959101279
+  }
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "arm": "think",
+  "train": {
+   "log_loss": 1.008372789680017e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "arm": "think_context",
+  "train": {
+   "log_loss": 1.1553848449695466e-05,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "arm": "think_context_rolling",
+  "train": {
+   "log_loss": 2.1075981248542537e-05,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "arm": "think",
+  "train": {
+   "log_loss": 1.021571643587469e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  }
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "arm": "think_context",
+  "train": {
+   "log_loss": 1.3284707763626182,
+   "auc": 0.0010810243492863213,
+   "ap": 0.28862727727400295
+  }
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "arm": "think_context_rolling",
+  "train": {
+   "log_loss": 0.5550561356945624,
+   "auc": 0.93184648754548,
+   "ap": 0.9311761213871188
+  }
+ }
+]

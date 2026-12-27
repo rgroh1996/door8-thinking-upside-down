@@ -1,0 +1,314 @@
+[
+ {
+  "task": "occupancy-period1",
+  "setup": "few groups",
+  "seed": 0,
+  "auc": 0.992928006478123,
+  "standard_auc": 0.9908581078397329,
+  "agreement": 0.9717909377246787
+ },
+ {
+  "task": "occupancy-period1",
+  "setup": "no groups",
+  "seed": 0,
+  "auc": 0.990179673095674,
+  "standard_auc": 0.9908581078397329,
+  "agreement": 0.987777408806646
+ },
+ {
+  "task": "occupancy-period1",
+  "setup": "small groups",
+  "seed": 0,
+  "auc": 0.9919097137248822,
+  "standard_auc": 0.9908581078397329,
+  "agreement": 0.9856844067022226
+ },
+ {
+  "task": "occupancy-period2",
+  "setup": "few groups",
+  "seed": 0,
+  "auc": 0.9948598174453549,
+  "standard_auc": 0.9941401718882913,
+  "agreement": 0.9456707111726472
+ },
+ {
+  "task": "occupancy-period2",
+  "setup": "no groups",
+  "seed": 0,
+  "auc": 0.9960754484535121,
+  "standard_auc": 0.9941401718882913,
+  "agreement": 0.9550480446596626
+ },
+ {
+  "task": "occupancy-period2",
+  "setup": "small groups",
+  "seed": 0,
+  "auc": 0.993550855841562,
+  "standard_auc": 0.9941401718882913,
+  "agreement": 0.8356701592962369
+ },
+ {
+  "task": "occupancy-period3",
+  "setup": "few groups",
+  "seed": 0,
+  "auc": 0.00600995262453596,
+  "standard_auc": 0.996625577354744,
+  "agreement": -0.9050417600035061
+ },
+ {
+  "task": "occupancy-period3",
+  "setup": "no groups",
+  "seed": 0,
+  "auc": 0.9963739963739964,
+  "standard_auc": 0.996625577354744,
+  "agreement": 0.989927862467916
+ },
+ {
+  "task": "occupancy-period3",
+  "setup": "small groups",
+  "seed": 0,
+  "auc": 0.996929767763101,
+  "standard_auc": 0.996625577354744,
+  "agreement": 0.9834229528737084
+ },
+ {
+  "task": "rig_accumulator-cooler3",
+  "setup": "few groups",
+  "seed": 1,
+  "auc": 0.15569422353961826,
+  "standard_auc": 0.9272158762290343,
+  "agreement": -0.8656155371594441
+ },
+ {
+  "task": "rig_accumulator-cooler3",
+  "setup": "no groups",
+  "seed": 1,
+  "auc": 0.860640182186235,
+  "standard_auc": 0.9272158762290343,
+  "agreement": 0.9110230478971179
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "setup": "few groups",
+  "seed": 1,
+  "auc": 0.19091599190283398,
+  "standard_auc": 0.9966563042220937,
+  "agreement": -0.24253309561116415
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "setup": "no groups",
+  "seed": 1,
+  "auc": 0.9998554077501446,
+  "standard_auc": 0.9966563042220937,
+  "agreement": 0.9921813115172095
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "setup": "few groups",
+  "seed": 1,
+  "auc": 0.9994781070322866,
+  "standard_auc": 0.9848385670057497,
+  "agreement": 0.9750486712080066
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "setup": "no groups",
+  "seed": 1,
+  "auc": 0.9883989385227776,
+  "standard_auc": 0.9848385670057497,
+  "agreement": 0.9891743241349353
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "setup": "few groups",
+  "seed": 1,
+  "auc": 0.14019151138716357,
+  "standard_auc": 0.9999741200828156,
+  "agreement": -0.788417301670191
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "setup": "no groups",
+  "seed": 1,
+  "auc": 1.0,
+  "standard_auc": 0.9999741200828156,
+  "agreement": 0.9814728929368572
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "setup": "few groups",
+  "seed": 1,
+  "auc": 1.0,
+  "standard_auc": 1.0,
+  "agreement": 0.9243134767157599
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "setup": "no groups",
+  "seed": 1,
+  "auc": 1.0,
+  "standard_auc": 1.0,
+  "agreement": 0.9191607304084862
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "setup": "few groups",
+  "seed": 1,
+  "auc": 8.392077878482643e-06,
+  "standard_auc": 1.0,
+  "agreement": -0.6792681320303329
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "setup": "no groups",
+  "seed": 1,
+  "auc": 1.0,
+  "standard_auc": 1.0,
+  "agreement": 0.9339220970437636
+ },
+ {
+  "task": "rig_accumulator-cooler3",
+  "setup": "few groups",
+  "seed": 2,
+  "auc": 0.15569422353961826,
+  "standard_auc": 0.9272158762290343,
+  "agreement": -0.8656155371594441
+ },
+ {
+  "task": "rig_accumulator-cooler3",
+  "setup": "no groups",
+  "seed": 2,
+  "auc": 0.8607350708502025,
+  "standard_auc": 0.9272158762290343,
+  "agreement": 0.9141203666793923
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "setup": "few groups",
+  "seed": 2,
+  "auc": 0.19091599190283398,
+  "standard_auc": 0.9966563042220937,
+  "agreement": -0.24253309561116415
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "setup": "no groups",
+  "seed": 2,
+  "auc": 0.9998554077501446,
+  "standard_auc": 0.9966563042220937,
+  "agreement": 0.9922697636927923
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "setup": "few groups",
+  "seed": 2,
+  "auc": 0.9994781070322866,
+  "standard_auc": 0.9848385670057497,
+  "agreement": 0.9750486712080066
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "setup": "no groups",
+  "seed": 2,
+  "auc": 0.9883989385227776,
+  "standard_auc": 0.9848385670057497,
+  "agreement": 0.9891743241349353
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "setup": "few groups",
+  "seed": 2,
+  "auc": 0.14019151138716357,
+  "standard_auc": 0.9999741200828156,
+  "agreement": -0.788417301670191
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "setup": "no groups",
+  "seed": 2,
+  "auc": 1.0,
+  "standard_auc": 0.9999741200828156,
+  "agreement": 0.9814811275968811
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "setup": "few groups",
+  "seed": 2,
+  "auc": 1.0,
+  "standard_auc": 1.0,
+  "agreement": 0.9243134767157599
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "setup": "no groups",
+  "seed": 2,
+  "auc": 1.0,
+  "standard_auc": 1.0,
+  "agreement": 0.9191607304084862
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "setup": "few groups",
+  "seed": 2,
+  "auc": 8.392077878482643e-06,
+  "standard_auc": 1.0,
+  "agreement": -0.6792681320303329
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "setup": "no groups",
+  "seed": 2,
+  "auc": 1.0,
+  "standard_auc": 1.0,
+  "agreement": 0.9339448811410677
+ },
+ {
+  "task": "rig_accumulator-cooler3",
+  "setup": "small groups",
+  "seed": 1,
+  "auc": 0.8687373481781375,
+  "standard_auc": 0.9272158762290343,
+  "agreement": 0.9324488874464127
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "setup": "small groups",
+  "seed": 1,
+  "auc": 1.0,
+  "standard_auc": 0.9966563042220937,
+  "agreement": 0.9873029046016427
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "setup": "small groups",
+  "seed": 1,
+  "auc": 1.0,
+  "standard_auc": 0.9848385670057497,
+  "agreement": 0.9834178215866647
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "setup": "small groups",
+  "seed": 1,
+  "auc": 1.0,
+  "standard_auc": 0.9999741200828156,
+  "agreement": 0.9818235502050768
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "setup": "small groups",
+  "seed": 1,
+  "auc": 0.9999999999999999,
+  "standard_auc": 1.0,
+  "agreement": 0.9201913412982177
+ },
+ {
+  "task": "rig_valve-cooler100",
+  "setup": "small groups",
+  "seed": 1,
+  "auc": 1.0,
+  "standard_auc": 1.0,
+  "agreement": 0.9421857224295577
+ }
+]

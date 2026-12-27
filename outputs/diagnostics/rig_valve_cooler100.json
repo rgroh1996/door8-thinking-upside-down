@@ -1,0 +1,114 @@
+[
+ {
+  "case": "repeat: group_col, log_loss",
+  "stream": {
+   "log_loss": 1.6414782985660974,
+   "auc": 8.392077878482643e-06,
+   "ap": 0.32399224369276847
+  },
+  "train": {
+   "log_loss": 1.3284707763626182,
+   "auc": 0.0010810243492863213,
+   "ap": 0.28862727727400295
+  },
+  "median_p": 0.08469303697347641,
+  "timings": {
+   "fit": {
+    "elapsed_s": 25.449,
+    "queue_wait_s": 2.557,
+    "train_set_transform_s": 0.349,
+    "fit_s": 22.542
+   },
+   "predict": {
+    "test_set_transform_queue_wait_s": 0.107,
+    "test_set_transform_s": 0.042,
+    "predict_queue_wait_s": 0.0,
+    "predict_s": 3.073
+   }
+  }
+ },
+ {
+  "case": "no group_col, log_loss",
+  "stream": {
+   "log_loss": 8.162278082101554e-05,
+   "auc": 1.0,
+   "ap": 1.0
+  },
+  "train": {
+   "log_loss": 1.021571643587469e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  },
+  "median_p": 0.9995275735855103,
+  "timings": {
+   "fit": {
+    "elapsed_s": 63.404,
+    "queue_wait_s": 2.961,
+    "train_set_transform_s": 0.384,
+    "fit_s": 60.06
+   },
+   "predict": {
+    "test_set_transform_queue_wait_s": 0.112,
+    "test_set_transform_s": 0.073,
+    "predict_queue_wait_s": 0.0,
+    "predict_s": 6.031
+   }
+  }
+ },
+ {
+  "case": "setting as plain column, log_loss",
+  "stream": {
+   "log_loss": 9.212279779349476e-05,
+   "auc": 1.0,
+   "ap": 1.0
+  },
+  "train": {
+   "log_loss": 1.0174479223449514e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  },
+  "median_p": 0.9994276762008667,
+  "timings": {
+   "fit": {
+    "elapsed_s": 77.069,
+    "queue_wait_s": 1.454,
+    "train_set_transform_s": 0.504,
+    "fit_s": 75.111
+   },
+   "predict": {
+    "test_set_transform_queue_wait_s": 0.113,
+    "test_set_transform_s": 0.086,
+    "predict_queue_wait_s": 0.0,
+    "predict_s": 7.169
+   }
+  }
+ },
+ {
+  "case": "no group_col, without the 50 new rows",
+  "stream": {
+   "log_loss": 0.0001311969998017704,
+   "auc": 1.0,
+   "ap": 1.0
+  },
+  "train": {
+   "log_loss": 1.021409640978898e-06,
+   "auc": 1.0,
+   "ap": 1.0
+  },
+  "median_p": 0.9995196461677551,
+  "timings": {
+   "fit": {
+    "elapsed_s": 67.02,
+    "queue_wait_s": 6.358,
+    "train_set_transform_s": 0.335,
+    "fit_s": 60.327
+   },
+   "predict": {
+    "test_set_transform_queue_wait_s": 0.105,
+    "test_set_transform_s": 0.046,
+    "predict_queue_wait_s": 0.0,
+    "predict_s": 5.938
+   }
+  }
+ }
+]
