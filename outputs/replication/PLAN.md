@@ -43,3 +43,8 @@ There are no runs without `group_col` at `medium`, so this says nothing about wh
 - **Second dataset: partly repeats.** 1 of 3 backwards with `group_col` (AUC 0.006), 0 of 3 without, 0 of 3 with small groups.
 - **Other seeds: rule met, but no new evidence.** 8 of 12 backwards with `group_col`, 0 of 12 without, 0 of 6 with small groups. With `group_col`, the predictions are the same for every seed.
 - **Different training rows: holds, exactly at the limit.** 6 of 12 backwards with `group_col`, 0 of 12 without. 10 of 12 end like the same case with all rows. All 24 runs finished.
+
+## Results (28 December 2026)
+
+- **Normal Thinking level: the flip also happens.** 4 of 6 backwards with `group_col` at `medium`, in the same four cases as at `micro`. All six runs give the same predictions as `micro` to the last stored digit, so this shows that the higher level does not help here; it is not a second, independent sighting of the flip.
+- The check gave the right answer in all 6 runs. All runs finished, for 195,806 tokens in total.

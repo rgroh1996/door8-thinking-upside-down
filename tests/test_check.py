@@ -40,3 +40,12 @@ def test_shipped_bike_answers_keep_every_recorded_run(tmp_path, monkeypatch):
     runs = load([t], "tabpfn4")["bikes"]["2026-11-05"]
     assert set(runs) == {"off", "off_group", "off_rolling", "think", "think_context", "think_context_rolling"}
     assert all(len(r.p) == len(t.y_stream) for r in runs.values())
+
+
+def test_medium_gives_the_same_predictions_as_micro():
+    cache = ROOT / "outputs" / "cache"
+    runs = sorted(cache.glob("rig_*__think_context_medium.json"))
+    assert len(runs) == 6
+    for f in runs:
+        medium, micro = (json.loads((cache / name).read_text())["p"] for name in (f.name, f.name.replace("_medium", "")))
+        assert medium == micro

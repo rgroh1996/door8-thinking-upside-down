@@ -78,7 +78,11 @@ The rule asked for 2 of 3 to call it repeated; 1 of 3 counts as "partly". The ch
 
 *(AUC; bold = backwards.)* 10 of the 12 runs ended like the same case with all rows. The other two came out right, among them the case in the README figure. So the flip is fragile: a small change in the rows can switch it on or off. The draws share most of their rows and come from one machine, so they don't say how common it is elsewhere.
 
-**The check over all different runs:** it caught `12 of 12` backwards runs with `0 of 57` false alarms (36 pilot runs, 9 on room occupancy, 24 with changed rows; seed repeats not counted). One catch was close: accumulator at `20%`, draw 1, had an agreement of only `−0.06`. All good runs were at `+0.54` or higher, so treat an agreement near zero as a warning too.
+**The default Thinking level: the same result.** All runs above use `micro`, the smallest level. `medium` is what you get when you switch Thinking on without choosing a level. We ran the six rig cases with `group_col` once more at `medium`; the rule, written first, asked for at least 3 of 6 backwards. We got **`4 of 6`**, and all six runs returned the same predictions as `micro` to the last stored digit. The check caught all four, with no false alarm on the other two.
+
+Our best guess at the reason: a higher level mainly allows a longer search, and with `group_col` the search ended after `15–34 s` at both levels. Without `group_col`, `micro` stopped at about `60 s` in all six cases, which looks like a time limit, so a higher level might change something there. We did not test that. The six runs cost `195,806` tokens in total, about as much as at `micro`, although the quoted maximum is 12 times higher. *(`scripts/medium.py`, `outputs/replication/summary_medium.json`)*
+
+**The check over all different runs:** it caught `12 of 12` backwards runs with `0 of 57` false alarms (36 pilot runs, 9 on room occupancy, 24 with changed rows; seed repeats and the identical `medium` runs not counted). One catch was close: accumulator at `20%`, draw 1, had an agreement of only `−0.06`. All good runs were at `+0.54` or higher, so treat an agreement near zero as a warning too.
 
 With all training rows, the flip appeared in 5 of 9 different cases with a few big groups. We can't yet say in advance which cases flip.
 
@@ -187,6 +191,7 @@ uv run python scripts/diagnose_groups.py alarm
 uv run python scripts/replicate.py --budget 3000000 # second dataset and other seeds; waits by itself at the limit of 30 Thinking fits per hour
 uv run python scripts/replicate.py --rows --budget 1200000 # the rig with 80% of the old rows
 uv run python scripts/replicate.py --summary        # 0 tokens; add --rows for the second part
+uv run python scripts/medium.py --budget 4500000      # the rig with group_col at the default level; without --budget it only prints the table
 ```
 
 `run.py` quotes the maximum token cap via `estimate_cost()` before every API call, halts cleanly if a call could exceed `--budget`, and resumes completed or pending server fits from cache without paying twice. The UCI datasets download automatically; Citi Bike reads the Door 1 parquet pool (`DOOR1_PARQUET`). Without it, the repo's `outputs/bikes_answers.csv` is enough to redraw the figures, but not to run the bike fits again.
@@ -195,7 +200,7 @@ uv run python scripts/replicate.py --summary        # 0 tokens; add --rows for t
 
 ## 6. Limitations
 
-- **Scope of the `group_col` inversion:** Observed on two datasets (4 of 6 rig cases, 1 of 3 room-occupancy cases), only at `thinking_effort="micro"`. Other seeds give the same result, so they add no evidence. On Citi Bike (`~2,290` station groups), `group_col` did not invert rankings.
+- **Scope of the `group_col` inversion:** Observed on two datasets (4 of 6 rig cases, 1 of 3 room-occupancy cases), at `thinking_effort="micro"`. `medium` was tried only on the six rig cases with `group_col` and gave identical predictions; higher levels, and `medium` without `group_col`, are untested. Other seeds give the same result, so they add no evidence. On Citi Bike (`~2,290` station groups), `group_col` did not invert rankings.
 - **Batch group scoring:** `predict_proba()` scores a test stream batch at once; when `group_col` is active, server-side group summaries may pool across test rows sent in the same batch (including the 154 ten-cycle groups).
 - **Simulated belt parameters & parallel billing:** Labels, probabilities, and server fit/predict durations come from live `TabPFN-4` runs, while belt speed, hold limits, and scrap/escape costs are user-configurable parameters in `app/index.html`. Parallel fits (`--parallel 6`) compute per-run fit tokens from server `elapsed_s × 800 tok/s` + `estimate_cost(operation="thinking_predict")` (within 1% of the bill for the pilot's Thinking fits; later bills include other calls made at the same time, so they can't be compared).
 - **Sample size across regimes:** Block-bootstrap intervals capture within-stream item dependence; `3` settings, months, or days per task remain a small sample of operating regimes.

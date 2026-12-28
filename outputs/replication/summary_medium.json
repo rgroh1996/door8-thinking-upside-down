@@ -1,0 +1,68 @@
+[
+ {
+  "task": "rig_valve-cooler100",
+  "standard_auc": 1.0,
+  "micro_auc": 8.392077878482643e-06,
+  "medium_auc": 8.392077878482643e-06,
+  "agreement": -0.6792681320303329,
+  "micro_fit_s": 28.38922012457624,
+  "medium_fit_s": 23.4937164580042,
+  "micro_tokens": 31247,
+  "medium_tokens": 39109
+ },
+ {
+  "task": "rig_valve-cooler3",
+  "standard_auc": 0.9999741200828156,
+  "micro_auc": 0.14019151138716357,
+  "medium_auc": 0.14019151138716357,
+  "agreement": -0.788417301670191,
+  "micro_fit_s": 28.40732983406633,
+  "medium_fit_s": 23.409619083002326,
+  "micro_tokens": 31135,
+  "medium_tokens": 38977
+ },
+ {
+  "task": "rig_accumulator-cooler3",
+  "standard_auc": 0.9272158762290343,
+  "micro_auc": 0.15569422353961826,
+  "medium_auc": 0.15569422353961826,
+  "agreement": -0.8656155371594441,
+  "micro_fit_s": 28.452890458982438,
+  "medium_fit_s": 38.55541299999459,
+  "micro_tokens": 33229,
+  "medium_tokens": 49236
+ },
+ {
+  "task": "rig_accumulator-cooler20",
+  "standard_auc": 0.9966563042220937,
+  "micro_auc": 0.19091599190283398,
+  "medium_auc": 0.19091599190283398,
+  "agreement": -0.24253309561116415,
+  "micro_fit_s": 23.286201999988407,
+  "medium_fit_s": 18.329774333004025,
+  "micro_tokens": 26371,
+  "medium_tokens": 22800
+ },
+ {
+  "task": "rig_valve-cooler20",
+  "standard_auc": 1.0,
+  "micro_auc": 1.0,
+  "medium_auc": 1.0,
+  "agreement": 0.9243134767157599,
+  "micro_fit_s": 18.32600370934233,
+  "medium_fit_s": 18.315619167005934,
+  "micro_tokens": 25650,
+  "medium_tokens": 22463
+ },
+ {
+  "task": "rig_accumulator-cooler100",
+  "standard_auc": 0.9848385670057497,
+  "micro_auc": 0.9994781070322866,
+  "medium_auc": 0.9994781070322866,
+  "agreement": 0.9750486712080066,
+  "micro_fit_s": 23.401169875171036,
+  "medium_fit_s": 18.394251040997915,
+  "micro_tokens": 27078,
+  "medium_tokens": 23221
+ }
+]

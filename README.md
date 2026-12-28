@@ -26,6 +26,8 @@ It wasn't a one-off:
 | Machine again, with 80% of the old rows | **6 of 12** | 0 of 12 |
 | Second dataset: is a room occupied? | **1 of 3** | 0 of 3 |
 
+**A higher Thinking level didn't help.** These runs use `micro`, the smallest level. We repeated the first six runs with `group_col` at `medium`, the default level, and got exactly the same predictions.
+
 **Probably why:** there are only three groups, and the few known answers from the new one are all the same. That isn't enough for Thinking to test itself fairly.
 
 ## What you can do
@@ -59,4 +61,4 @@ uv run python scripts/story.py
 uv run pytest -q
 ```
 
-**Limits:** we only tried the smallest Thinking level (`micro`), and we can't say in advance when the flip happens: a small change in the rows can switch it on or off, even for the case in the picture. We picked the best versions in the second table after seeing the results. On the machine, Thinking gave better probabilities, but a slightly worse order than Standard. All numbers, sources and commands are in [DETAILS.md](DETAILS.md).
+**Limits:** we tried `medium` only on the machine with `group_col`, and no higher level. We can't say in advance when the flip happens: a small change in the rows can switch it on or off, even for the case in the picture. We picked the best versions in the second table after seeing the results. On the machine, Thinking gave better probabilities, but a slightly worse order than Standard. All numbers, sources and commands are in [DETAILS.md](DETAILS.md).
