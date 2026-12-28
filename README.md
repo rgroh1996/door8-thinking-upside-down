@@ -28,12 +28,14 @@ It wasn't a one-off:
 
 **A higher Thinking level didn't help.** These runs use `micro`, the smallest level. We repeated the first six runs with `group_col` at `medium`, the default level, and got exactly the same predictions.
 
+[Prior Labs' own guide](https://docs.priorlabs.ai/cookbook/experiment_with_thinking_mode) uses `group_col` with three big groups too, and there it helps. One difference: we also had a few answers from the new group, all the same.
+
 **Probably why:** there are only three groups, and the few known answers from the new one are all the same. That isn't enough for Thinking to test itself fairly.
 
 ## What you can do
 
 - **Check it:** run Standard too and compare the two orders. If they are opposite or have little in common, don't use Thinking's result. This needs no labels. It caught all 12 backwards results in 69 Thinking runs, one of them only just, with no false alarms.
-- **Fix it:** leave `group_col` out, or use many small groups instead of a few big ones.
+- **Fix it:** leave `group_col` out, or use many small groups instead of a few big ones. Or keep `group_col` and turn Thinking off: that never flipped on the machine (0 of 6).
 
 ## So, Thinking on or off?
 
